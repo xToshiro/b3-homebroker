@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: homebroker_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_data:/data
+    environment:
+      - DATABASE_URL=sqlite:////data/homebroker.db
+      - JWT_SECRET_KEY=b3_homebroker_secret_key_change_me_in_production_1234567890
+      - ACCESS_TOKEN_EXPIRE_MINUTES=120
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: homebroker_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:
