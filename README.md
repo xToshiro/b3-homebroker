@@ -1,12 +1,23 @@
-# B3 Homebroker Dashboard 📊✈️
+# B3 Homebroker Dashboard 📊
 
 A modern, high-performance web-based trading terminal and portfolio simulator designed for Brazilian stock market (B3) investors. Features premium dark-mode aesthetics, responsive layouts for vertical/portrait monitors, real-time-like simulations, and direct B3 spreadsheet import parsing.
+
+> [!WARNING]
+> **SIMULATION ONLY / APENAS SIMULAÇÃO:** This application is a **sandbox portfolio simulator**. It **does NOT execute real buying or selling orders** on the actual B3 exchange. All transactions, cash adjustments, and portfolios are simulated using virtual balances and live yfinance market data for tracking and educational purposes.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688.svg?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/Frontend-React-61DAFB.svg?logo=react&logoColor=black)
 ![Docker](https://img.shields.io/badge/Deployment-Docker-2496ED.svg?logo=docker&logoColor=white)
+
+---
+
+## 📷 Interface Previews
+
+| Desktop (Horizontal Layout) | Vertical Monitor (Portrait Layout) |
+| :---: | :---: |
+| ![Desktop Horizontal Layout](Horizontal-mode.png) | ![Portrait Vertical Layout](Vertical-mode.png) |
 
 ---
 
